@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+  <div class="page">
+    <h1>Ejercicio 2</h1>
+
+    <form method="post">
+      <label>Nombre 1</label>
+      <input type="text" name="nombre1" required>
+
+      <label>Nombre 2</label>
+      <input type="text" name="nombre2" required>
+
+      <label>Nombre 3</label>
+      <input type="text" name="nombre3" required>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <a class="volver" href="/">Volver al menú</a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Resultado Ejercicio 2</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+  <div class="page">
+    <h1>Resultado Ejercicio 2</h1>
+
+    <p><b>Nombre con más letras:</b> {{ mayor }}</p>
+    <p><b>Cantidad de letras:</b> {{ cantidad }}</p>
+
+    <a class="volver" href="/">Volver al menú</a>
+  </div>
+
+</body>
+</html>
